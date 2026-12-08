@@ -1,1 +1,6 @@
-{"code":104,"version":"4.6.55","url":"https://github.com/wolf1306/movy/releases/download/v4.6.55/MOVY-4.6.55.apk","notes":"First public release."}
+{
+  "code": 105,
+  "version": "4.6.56",
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.56/MOVY-4.6.56.apk",
+  "notes": "Sports hub fix: the Leagues panel and the games list now scroll independently on tablet."
+}
