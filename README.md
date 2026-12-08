@@ -2,7 +2,7 @@
 
 **Your movies, shows and live TV — all in one beautiful place.**
 
-MOVY is a media player for Android. It plays *your own* subscriptions: add your provider in the first-run setup and your live channels, movies and series are organized into one fast, modern app for phone, tablet and TV.
+MOVY is a media player for Android. It plays *your own* subscriptions: add your provider in the first-run setup and your live channels, movies and series are organized into one fast, modern app for Android phones and tablets.
 
 > MOVY ships with no content and no providers. You bring your own subscription; MOVY gives it a better home.
 
