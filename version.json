@@ -1,6 +1,6 @@
 {
-  "code": 106,
-  "version": "4.6.57",
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.57/MOVY-4.6.57.apk",
-  "notes": "Pull-to-refresh removed (no more accidental refreshes). New refresh button in the top bar. Sports hub scroll fix included."
+  "code": 107,
+  "version": "4.6.58",
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.58/MOVY-4.6.58.apk",
+  "notes": "Quick Channels is now a compact floating panel with a search box at the top. Pull-to-refresh removed in 4.6.57."
 }
