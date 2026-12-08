@@ -6,11 +6,21 @@ MOVY is a media player for Android. It plays *your own* subscriptions: add your 
 
 > MOVY ships with no content and no providers. You bring your own subscription; MOVY gives it a better home.
 
+![MOVY on phone and tablet](screenshots/banner.png)
+
 ## Download
 
 **[⬇ Download MOVY-4.6.55.apk](https://github.com/wolf1306/movy/releases/download/v4.6.55/MOVY-4.6.55.apk)** (Android 7.0+, ~3 MB)
 
 Or browse all versions on the [Releases](https://github.com/wolf1306/movy/releases) page. MOVY checks for updates by itself and offers the new version in the app.
+
+## Screenshots
+
+| Phone | Tablet |
+| --- | --- |
+| ![Home](screenshots/phone-home.png) | ![Home on tablet](screenshots/tablet-home.png) |
+| ![Top 10 rows](screenshots/phone-home-rows.png) | ![Sports on tablet](screenshots/tablet-sports.png) |
+| ![Movie detail](screenshots/phone-detail.png) | ![Live TV on tablet](screenshots/tablet-live.png) |
 
 ## Features
 
