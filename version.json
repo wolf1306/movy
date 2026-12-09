@@ -1,6 +1,6 @@
 {
-  "code": 107,
-  "version": "4.6.58",
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.58/MOVY-4.6.58.apk",
-  "notes": "Quick Channels is now a compact floating panel with a search box at the top. Pull-to-refresh removed in 4.6.57."
+  "code": 108,
+  "version": "4.6.59",
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.59/MOVY-4.6.59.apk",
+  "notes": "New: M3U / M3U8 playlist providers \u2014 add a playlist URL in Profile, MOVY sorts channels, movies and series automatically."
 }
