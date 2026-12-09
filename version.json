@@ -1,6 +1,6 @@
 {
-  "version": "4.6.64",
-  "code": 113,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.64/MOVY-4.6.64.apk",
-  "notes": "Catch-up fix for portals: fresh guide data every time and restart-from-start on the show that is on now, plus the home screen now retries by itself when a provider times out."
+  "version": "4.6.65",
+  "code": 114,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.65/MOVY-4.6.65.apk",
+  "notes": "Catch-up channels are now badged in the Live list (with how many days back, when the provider says), and a new Catch-up filter chip shows only those channels."
 }
