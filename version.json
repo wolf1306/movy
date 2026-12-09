@@ -1,6 +1,6 @@
 {
-  "version": "4.6.61",
-  "code": 110,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.61/MOVY-4.6.61.apk",
-  "notes": "New: Stalker / MAG portal support. Add your portal URL and MAC address in Profile > Providers and watch Live TV."
+  "version": "4.6.62",
+  "code": 111,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.62/MOVY-4.6.62.apk",
+  "notes": "Stalker fix: portal channels now start on the first tap. MOVY warms the portal session up properly and retries slow link requests by itself."
 }
