@@ -1,6 +1,6 @@
 {
-  "version": "4.6.63",
-  "code": 112,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.63/MOVY-4.6.63.apk",
-  "notes": "Stalker portals: faster channel starts (links are cached and auto-refreshed if a stream drops), a real program guide, and catch-up on past programs where the portal offers it."
+  "version": "4.6.64",
+  "code": 113,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.64/MOVY-4.6.64.apk",
+  "notes": "Catch-up fix for portals: fresh guide data every time and restart-from-start on the show that is on now, plus the home screen now retries by itself when a provider times out."
 }
