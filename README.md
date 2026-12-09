@@ -10,7 +10,7 @@ MOVY is a media player for Android. It plays *your own* subscriptions: add your 
 
 ## Download
 
-**[⬇ Download MOVY-4.6.66.apk](https://github.com/wolf1306/movy/releases/download/v4.6.66/MOVY-4.6.66.apk)** (Android 7.0+, ~3 MB)
+**[⬇ Download MOVY-4.6.67.apk](https://github.com/wolf1306/movy/releases/download/v4.6.67/MOVY-4.6.67.apk)** (Android 7.0+, ~3 MB)
 
 Or browse all versions on the [Releases](https://github.com/wolf1306/movy/releases) page. MOVY checks for updates by itself and offers the new version in the app.
 
