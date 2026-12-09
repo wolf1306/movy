@@ -1,6 +1,6 @@
 {
-  "version": "4.6.71",
-  "code": 120,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.71/MOVY-4.6.71.apk",
-  "notes": "Live TV now fits the screen the right way: full picture in portrait, full screen in landscape."
+  "version": "4.6.72",
+  "code": 121,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.72/MOVY-4.6.72.apk",
+  "notes": "Catch-up is now in the player: restart the current program, pick an earlier one, or enter an exact time to jump to."
 }
