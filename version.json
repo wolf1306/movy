@@ -1,6 +1,6 @@
 {
-  "version": "4.6.62",
-  "code": 111,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.62/MOVY-4.6.62.apk",
-  "notes": "Stalker fix: portal channels now start on the first tap. MOVY warms the portal session up properly and retries slow link requests by itself."
+  "version": "4.6.63",
+  "code": 112,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.63/MOVY-4.6.63.apk",
+  "notes": "Stalker portals: faster channel starts (links are cached and auto-refreshed if a stream drops), a real program guide, and catch-up on past programs where the portal offers it."
 }
