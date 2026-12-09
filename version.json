@@ -1,6 +1,6 @@
 {
-  "version": "4.6.65",
-  "code": 114,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.65/MOVY-4.6.65.apk",
-  "notes": "Catch-up channels are now badged in the Live list (with how many days back, when the provider says), and a new Catch-up filter chip shows only those channels."
+  "version": "4.6.66",
+  "code": 115,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.66/MOVY-4.6.66.apk",
+  "notes": "The app now checks for updates fresh every time it opens, while it loads, and offers them right away."
 }
