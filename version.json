@@ -1,6 +1,6 @@
 {
-  "version": "4.6.60",
-  "code": 109,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.60/MOVY-4.6.60.apk",
-  "notes": "New update system: MOVY now offers updates when you open it, and Profile > App updates has a Check for updates button."
+  "version": "4.6.61",
+  "code": 110,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.61/MOVY-4.6.61.apk",
+  "notes": "New: Stalker / MAG portal support. Add your portal URL and MAC address in Profile > Providers and watch Live TV."
 }
