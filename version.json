@@ -1,6 +1,6 @@
 {
-  "version": "4.6.67",
-  "code": 116,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.67/MOVY-4.6.67.apk",
-  "notes": "If a device cannot decode a channel's video (sound but no picture), MOVY now explains it in plain words and offers to open the channel in an external player like VLC."
+  "version": "4.6.68",
+  "code": 117,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.68/MOVY-4.6.68.apk",
+  "notes": "Live TV now fills the screen automatically, the refresh button also checks for updates, and switching providers loads that provider completely fresh."
 }
