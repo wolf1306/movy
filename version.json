@@ -1,6 +1,6 @@
 {
-  "version": "4.6.69",
-  "code": 118,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.69/MOVY-4.6.69.apk",
-  "notes": "The Quick Channels panel in the player now shows what is on each channel (Now and Next) and marks the channel you are watching."
+  "version": "4.6.70",
+  "code": 119,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.70/MOVY-4.6.70.apk",
+  "notes": "New: a What’s New screen appears after each update to show what changed. Quick Channels now shows Now and Next for each channel."
 }
