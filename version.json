@@ -1,6 +1,6 @@
 {
-  "code": 108,
-  "version": "4.6.59",
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.59/MOVY-4.6.59.apk",
-  "notes": "New: M3U / M3U8 playlist providers \u2014 add a playlist URL in Profile, MOVY sorts channels, movies and series automatically."
+  "version": "4.6.60",
+  "code": 109,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.60/MOVY-4.6.60.apk",
+  "notes": "New update system: MOVY now offers updates when you open it, and Profile > App updates has a Check for updates button."
 }
