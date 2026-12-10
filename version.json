@@ -1,6 +1,6 @@
 {
-  "version": "4.6.75",
-  "code": 124,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.75/MOVY-4.6.75.apk",
-  "notes": "Fixed: the catch-up button in the player opened its screen behind the video, so nothing seemed to happen until you pressed back. It now appears on top right away. The same fix covers the video-not-supported help screen."
+  "version": "4.6.76",
+  "code": 125,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.76/MOVY-4.6.76.apk",
+  "notes": "Provider cleanup: deleting a provider now removes its favorites, Continue Watching and cached catalog with it, and a brand-new provider starts completely clean \u2014 nothing left over from the old one. Editing a provider into a different account does the same."
 }
