@@ -1,6 +1,6 @@
 {
-  "version": "4.6.80",
-  "code": 129,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.80/MOVY-4.6.80.apk",
-  "notes": "Catch-up now tries every link format providers use before giving up and returning you to live."
+  "version": "4.6.81",
+  "code": 130,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.81/MOVY-4.6.81.apk",
+  "notes": "If catch-up fails completely on three different channels, MOVY hides the catch-up button and badges for that provider. Editing the provider brings it back."
 }
