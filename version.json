@@ -1,6 +1,6 @@
 {
-  "version": "4.6.81",
-  "code": 130,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.81/MOVY-4.6.81.apk",
-  "notes": "If catch-up fails completely on three different channels, MOVY hides the catch-up button and badges for that provider. Editing the provider brings it back."
+  "version": "4.6.82",
+  "code": 131,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.82/MOVY-4.6.82.apk",
+  "notes": "New Extension Market on Home: add providers, install XMLTV guide sources, subtitle language, and 20 themes including Crimson Noir, Forest and Mono."
 }
