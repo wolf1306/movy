@@ -1,6 +1,6 @@
 {
-  "version": "4.6.77",
-  "code": 126,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.77/MOVY-4.6.77.apk",
-  "notes": "The catch-up screen is now a compact panel at the bottom instead of taking over the whole screen. The provider switcher menu now opens right under the provider button you tapped."
+  "version": "4.6.78",
+  "code": 127,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.78/MOVY-4.6.78.apk",
+  "notes": "Fixed for real: the catch-up panel (and the video-not-supported help screen) now actually appears over the playing video."
 }
