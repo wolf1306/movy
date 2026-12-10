@@ -1,6 +1,6 @@
 {
-  "version": "4.6.79",
-  "code": 128,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.79/MOVY-4.6.79.apk",
-  "notes": "If a catch-up program fails to play, MOVY now tries the alternate stream format, and if that fails too it returns you to the live channel instead of stopping playback."
+  "version": "4.6.80",
+  "code": 129,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.80/MOVY-4.6.80.apk",
+  "notes": "Catch-up now tries every link format providers use before giving up and returning you to live."
 }
