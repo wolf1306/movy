@@ -1,6 +1,6 @@
 {
-  "version": "4.6.84",
-  "code": 133,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.84/MOVY-4.6.84.apk",
-  "notes": "Updates now happen inside MOVY: tap Update now, watch the download bar, tap Install. No more browser downloads."
+  "version": "4.6.85",
+  "code": 134,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.85/MOVY-4.6.85.apk",
+  "notes": "Subscription countdown on every provider (days, then hours on the last day), episode list inside the player while a series plays, and the whole app refreshes itself when providers change."
 }
