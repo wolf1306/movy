@@ -1,6 +1,6 @@
 {
-  "version": "4.6.88",
-  "code": 137,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.88/MOVY-4.6.88.apk",
-  "notes": "Update download runs on its own dedicated connection instead of queuing behind guide and catalog loading \u2014 no more stuck on Starting."
+  "version": "5.0",
+  "code": 200,
+  "url": "https://github.com/wolf1306/movy/releases/download/v5.0/MOVY-5.0.apk",
+  "notes": "MOVY 5.0 \u2014 the big one: beautiful new home, faster everywhere, picture-in-picture, last channel, subtitle styling, real notifications, provider health, Stalker movies & series, profiles, decoder fallback."
 }
