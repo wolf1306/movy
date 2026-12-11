@@ -1,6 +1,6 @@
 {
-  "version": "4.6.87",
-  "code": 136,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.87/MOVY-4.6.87.apk",
-  "notes": "The provider chip now shows your subscription days left instead of the username, so the countdown is never cut off."
+  "version": "4.6.88",
+  "code": 137,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.88/MOVY-4.6.88.apk",
+  "notes": "Update download runs on its own dedicated connection instead of queuing behind guide and catalog loading \u2014 no more stuck on Starting."
 }
