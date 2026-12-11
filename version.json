@@ -1,6 +1,6 @@
 {
-  "version": "5.0.1",
-  "code": 201,
-  "url": "https://github.com/wolf1306/movy/releases/download/v5.0.1/MOVY-5.0.1.apk",
-  "notes": "Extensions moved off the front of Home \u2014 bottom of Home and in Profile now, so your shows come first."
+  "version": "5.1",
+  "code": 210,
+  "url": "https://github.com/wolf1306/movy/releases/download/v5.1/MOVY-5.1.apk",
+  "notes": "Kids mode with parent PIN, My 24/7 channels, custom home rows, EPG offset + guide matching, incognito profile, new-episode alerts."
 }
