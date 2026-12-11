@@ -1,6 +1,6 @@
 {
-  "version": "4.6.83",
-  "code": 132,
-  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.83/MOVY-4.6.83.apk",
-  "notes": "Fixed: movies and episodes could start playing behind the description/seasons panel. Playback now always clears panels first."
+  "version": "4.6.84",
+  "code": 133,
+  "url": "https://github.com/wolf1306/movy/releases/download/v4.6.84/MOVY-4.6.84.apk",
+  "notes": "Updates now happen inside MOVY: tap Update now, watch the download bar, tap Install. No more browser downloads."
 }
