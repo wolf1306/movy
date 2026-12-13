@@ -1,6 +1,6 @@
 {
-  "version": "5.4.3",
-  "code": 237,
-  "url": "https://github.com/wolf1306/movy/releases/download/v5.4.3/MOVY-5.4.3.apk",
-  "notes": "Movies/Shows open instantly from cache and fill in progressively; top Loading pill removed; series episodes timeout/retry/cache fix."
+  "version": "6.0.0",
+  "code": 238,
+  "url": "https://github.com/wolf1306/movy/releases/download/v6.0.0/MOVY-6.0.0.apk",
+  "notes": "MOVY rebuilt from the ground up: brand-new clean core. Providers, favorites, settings and Continue Watching carry over. Episodes, channels and Play run on a priority lane and never queue behind background work."
 }
