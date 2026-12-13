@@ -1,6 +1,6 @@
 {
-  "version": "5.4.1",
-  "code": 235,
-  "url": "https://github.com/wolf1306/movy/releases/download/v5.4.1/MOVY-5.4.1.apk",
-  "notes": "Sports-only layouts + TV-style player option, subtitle offset, instant genre counts from cache with background update."
+  "version": "5.4.2",
+  "code": 236,
+  "url": "https://github.com/wolf1306/movy/releases/download/v5.4.2/MOVY-5.4.2.apk",
+  "notes": "Movies/Shows open instantly from cache and fill in progressively; top Loading pill removed; series episodes timeout/retry/cache fix."
 }
