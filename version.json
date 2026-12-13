@@ -1,6 +1,6 @@
 {
-  "version": "6.1.8",
-  "code": 253,
-  "url": "https://github.com/wolf1306/movy/releases/download/v6.1.8/MOVY-6.1.8.apk",
-  "notes": "Live player watchdog verify"
+  "version": "6.1.9",
+  "code": 254,
+  "url": "https://github.com/wolf1306/movy/releases/download/v6.1.9/MOVY-6.1.9.apk",
+  "notes": "Faster Live, updater and provider saving fixes"
 }
