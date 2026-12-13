@@ -1,6 +1,6 @@
 {
-  "version": "6.0.3",
-  "code": 241,
-  "url": "https://github.com/wolf1306/movy/releases/download/v6.0.3/MOVY-6.0.3.apk",
+  "version": "6.0.4",
+  "code": 242,
+  "url": "https://github.com/wolf1306/movy/releases/download/v6.0.4/MOVY-6.0.4.apk",
   "notes": "Clean start: cleared leftover caches from the test builds and rescanned your provider fresh. Providers, favorites and settings untouched. Longer connection timeout and clean errors."
 }
