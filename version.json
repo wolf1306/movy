@@ -1,6 +1,6 @@
 {
-  "version": "6.1.5",
-  "code": 250,
-  "url": "https://github.com/wolf1306/movy/releases/download/v6.1.5/MOVY-6.1.5.apk",
-  "notes": "Clean start: cleared leftover caches from the test builds and rescanned your provider fresh so channels and favorites load cleanly."
+  "version": "6.1.6",
+  "code": 251,
+  "url": "https://github.com/wolf1306/movy/releases/download/v6.1.6/MOVY-6.1.6.apk",
+  "notes": "Clean start: cleared leftover caches from the test builds and rescanned your provider fresh — your library and settings stay untouched. Tap Install when prompted."
 }
