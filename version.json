@@ -1,6 +1,6 @@
 {
-  "version": "6.0.0",
-  "code": 238,
-  "url": "https://github.com/wolf1306/movy/releases/download/v6.0.0/MOVY-6.0.0.apk",
-  "notes": "MOVY rebuilt from the ground up: brand-new clean core. Providers, favorites, settings and Continue Watching carry over. Episodes, channels and Play run on a priority lane and never queue behind background work."
+  "version": "6.0.1",
+  "code": 239,
+  "url": "https://github.com/wolf1306/movy/releases/download/v6.0.1/MOVY-6.0.1.apk",
+  "notes": "Back to the MOVY you know: restored the 5.3.3 app and UI exactly as it was before today's changes. Providers, favorites and settings carry over."
 }
