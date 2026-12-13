@@ -1,6 +1,6 @@
 {
-  "version": "5.3.3",
-  "code": 233,
-  "url": "https://github.com/wolf1306/movy/releases/download/v5.3.3/MOVY-5.3.3.apk",
-  "notes": "Sports Hub columns scroll independently on tablet."
+  "version": "5.4.1",
+  "code": 235,
+  "url": "https://github.com/wolf1306/movy/releases/download/v5.4.1/MOVY-5.4.1.apk",
+  "notes": "Sports-only layouts + TV-style player option, subtitle offset, instant genre counts from cache with background update."
 }
