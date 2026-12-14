@@ -1,1 +1,1 @@
-{"code":285,"notes":"Make any show a 24/7 channel, plus Kids 24/7 with parent PIN.","url":"https://github.com/wolf1306/movy/releases/download/v6.2.3/MOVY-6.2.3.apk","version":"6.2.3"}
+{"code":287,"notes":"Sports ticker full width and cleaner Sports header. Adding a provider loads everything first (channels, movies, shows, guide, artwork), then you pick categories. This device gets its own MAC for Stalker/MAG.","url":"https://github.com/wolf1306/movy/releases/download/v6.2.5/MOVY-6.2.5.apk","version":"6.2.5"}

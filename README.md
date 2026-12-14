@@ -12,7 +12,7 @@ MOVY is a media player for Android. It plays *your own* subscriptions: add your 
 
 ### Phone & tablet
 
-**[⬇ Download MOVY-6.2.3.apk](https://github.com/wolf1306/movy/releases/download/v6.2.3/MOVY-6.2.3.apk)** (Android 7.0+, ~3 MB)
+**[⬇ Download MOVY-6.2.5.apk](https://github.com/wolf1306/movy/releases/download/v6.2.5/MOVY-6.2.5.apk)** (Android 7.0+, ~3 MB)
 
 ### Android TV
 
