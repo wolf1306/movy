@@ -1,1 +1,1 @@
-{"version": "1.2", "code": 117, "url": "https://github.com/wolf1306/movy/releases/download/tv-v1.2/MOVY-TV-1.2.apk", "notes": "Add Provider fixed: Xtream/M3U/Stalker easy to pick, keyboard only when you press OK, and your TV's MAC shown big to give your provider."}
+{"code":118,"notes":"New providers load everything first — channels, guide, movies, shows and posters — then Home, so nothing freezes or lags. Updater loop fixed.","url":"https://github.com/wolf1306/movy/releases/download/tv-v1.3/MOVY-TV-1.3.apk","version":"1.3"}
