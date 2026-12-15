@@ -12,11 +12,11 @@ MOVY is a media player for Android. It plays *your own* subscriptions: add your 
 
 ### Phone & tablet
 
-**[⬇ Download MOVY-6.2.18.apk](https://github.com/wolf1306/movy/releases/download/v6.2.18/MOVY-6.2.18.apk)** (Android 7.0+, ~3 MB)
+**[⬇ Download MOVY-6.2.19.apk](https://github.com/wolf1306/movy/releases/download/v6.2.19/MOVY-6.2.19.apk)** (Android 7.0+, ~3 MB)
 
 ### Android TV
 
-**[⬇ Download MOVY-TV-1.28.apk](https://github.com/wolf1306/movy/releases/download/tv-v1.28/MOVY-TV-1.28.apk)** (Android TV / Google TV, Android 7.0+, ~3.5 MB)
+**[⬇ Download MOVY-TV-1.30.apk](https://github.com/wolf1306/movy/releases/download/tv-v1.30/MOVY-TV-1.30.apk)** (Android TV / Google TV, Android 7.0+, ~3.5 MB)
 
 > **Downloader code: `1033142`** — open the Downloader app on your TV and enter this code to install MOVY TV directly.
 
