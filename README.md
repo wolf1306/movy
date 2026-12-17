@@ -29,3 +29,11 @@ Or browse all versions on the [Releases](https://github.com/wolf1306/movy/releas
 | Phone | Tablet |
 | --- | --- |
 | ![Home](screenshots/phone-home.png) | ![Home on tablet](screenshots/tablet-home.png) |
+
+## License — authorization required
+
+© MOVY is my original work (Michael Sayed), all rights reserved. MOVY is **not open source**.
+
+You're welcome to download and use the official MOVY apps for your own personal use with your own provider. But using, copying, forking, modifying, rebranding, redistributing, or creating derivative works from MOVY or this repository requires my **prior written authorization**.
+
+See [LICENSE](LICENSE) for the full terms.
