@@ -12,7 +12,7 @@ MOVY is a media player for Android. It plays *your own* subscriptions: add your 
 
 ### Phone & tablet
 
-**[⬇ Download MOVY-6.2.54.apk](https://github.com/wolf1306/movy/releases/download/v6.2.54/MOVY-6.2.54.apk)** (Android 7.0+, ~38 MB with software decoding)
+**[⬇ Download MOVY-6.2.59.apk](https://github.com/wolf1306/movy/releases/download/v6.2.59/MOVY-6.2.59.apk)** (Android 7.0+, ~38 MB with software decoding)
 
 ### Android TV
 
@@ -32,7 +32,7 @@ MOVY phone/tablet and MOVY TV share this one repository, so add it **twice** in 
 - Source URL: `https://github.com/wolf1306/movy`
 - Filter release titles by regular expression: `^MOVY [0-9]`
 - Filter APKs by regular expression: `^MOVY-[0-9].*\.apk$`
-- Release tags look like `v6.2.53`; APKs look like `MOVY-6.2.54.apk`. The digit right after `MOVY-` keeps every `MOVY-TV-…` build out.
+- Release tags look like `v6.2.53`; APKs look like `MOVY-6.2.59.apk`. The digit right after `MOVY-` keeps every `MOVY-TV-…` build out.
 
 **Android TV**
 - Source URL: `https://github.com/wolf1306/movy`
