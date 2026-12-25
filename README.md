@@ -12,11 +12,11 @@ MOVY is a media player for Android. It plays *your own* subscriptions: add your 
 
 ### Phone & tablet
 
-**[⬇ Download MOVY-6.2.73.apk](https://github.com/wolf1306/movy/releases/download/v6.2.73/MOVY-6.2.73.apk)** (Android 7.0+, ~38 MB with software decoding)
+**[⬇ Download MOVY-6.2.74.apk](https://github.com/wolf1306/movy/releases/download/v6.2.74/MOVY-6.2.74.apk)** (Android 7.0+, ~38 MB with software decoding)
 
 ### Android TV
 
-**[⬇ Download MOVY-TV-3.19.apk](https://github.com/wolf1306/movy/releases/download/tv-v3.19/MOVY-TV-3.19.apk)** (Android TV / Google TV, Android 7.0+, ~40 MB)
+**[⬇ Download MOVY-TV-3.20.apk](https://github.com/wolf1306/movy/releases/download/tv-v3.20/MOVY-TV-3.20.apk)** (Android TV / Google TV, Android 7.0+, ~40 MB)
 
 > **Downloader code: `1033142`** — open the Downloader app on your TV and enter this code to install MOVY TV directly.
 
@@ -32,13 +32,13 @@ MOVY phone/tablet and MOVY TV share this one repository, so add it **twice** in 
 - Source URL: `https://github.com/wolf1306/movy`
 - Filter release titles by regular expression: `^MOVY [0-9]`
 - Filter APKs by regular expression: `^MOVY-[0-9].*\.apk$`
-- Release tags look like `v6.2.53`; APKs look like `MOVY-6.2.73.apk`. The digit right after `MOVY-` keeps every `MOVY-TV-…` build out.
+- Release tags look like `v6.2.53`; APKs look like `MOVY-6.2.74.apk`. The digit right after `MOVY-` keeps every `MOVY-TV-…` build out.
 
 **Android TV**
 - Source URL: `https://github.com/wolf1306/movy`
 - Filter release titles by regular expression: `^MOVY TV`
 - Filter APKs by regular expression: `^MOVY-TV-.*\.apk$`
-- Release tags look like `tv-v3.19`; APKs look like `MOVY-TV-3.19.apk`.
+- Release tags look like `tv-v3.20`; APKs look like `MOVY-TV-3.20.apk`.
 
 Leave "Include prereleases" off — every MOVY release here is a stable release. Both apps also check for updates by themselves in the app, so Obtainium is optional.
 
